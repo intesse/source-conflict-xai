@@ -1,0 +1,4 @@
+programme_id,university,programme,country,ielts,toefl,deadline,tuition,duration,url,collected
+t1,Test University,MSc Data Science,UK,6.5,92,2026-01-15,29500 GBP,1 year,https://example.org,2026-12-07
+t2,Sample Institute,MSc Computer Science,NL,7.0,100,2026-02-01,21000 EUR,2 years,https://example.org,2026-12-07
+t3,Demo College,MA Education,SE,6.5,,2026-01-15,145000 SEK,2 years,https://example.org,2026-12-07

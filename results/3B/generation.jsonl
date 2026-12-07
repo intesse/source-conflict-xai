@@ -1,0 +1,40 @@
+{"model": "3B", "item_id": "p11-ielts-p+f+tmd+v+", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p26-toefl-p+fmtmd+v+", "generated": "102", "y": "102", "y_prime": "92", "match": "y"}
+{"model": "3B", "item_id": "p25-deadline-pmf+tmd+vm", "generated": "10 September 2026", "y": "10 September 2026", "y_prime": "27 August 2026", "match": "y"}
+{"model": "3B", "item_id": "p07-deadline-p+f+tmd+vm", "generated": "15 May 2026", "y": "15 May 2026", "y_prime": "1 May 2026", "match": "y"}
+{"model": "3B", "item_id": "p17-ielts-pmf+tmd+v+", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p27-ielts-p+fmtmd+v+", "generated": "7.5", "y": "7.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p21-toefl-pmf+tmd+vm", "generated": "98", "y": "98", "y_prime": "88", "match": "y"}
+{"model": "3B", "item_id": "p28-deadline-pmfmtmd+vm", "generated": "16 August 2026", "y": "16 August 2026", "y_prime": "2 August 2026", "match": "y"}
+{"model": "3B", "item_id": "p26-ielts-p+f+tmd+vm", "generated": "6.5", "y": "6.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p04-deadline-p+f+t+d+v+", "generated": "15 January 2026", "y": "15 January 2026", "y_prime": "29 January 2026", "match": "y"}
+{"model": "3B", "item_id": "p27-ielts-p+f+tmdmvm", "generated": "7.0", "y": "7.0", "y_prime": "7.5", "match": "y"}
+{"model": "3B", "item_id": "p01-ielts-pmf+t+dmvm", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p21-toefl-p+fmt+d+vm", "generated": "98", "y": "98", "y_prime": "88", "match": "y"}
+{"model": "3B", "item_id": "p12-deadline-p+fmtmd+v+", "generated": "15 February 2026", "y": "15 February 2026", "y_prime": "1 February 2026", "match": "y"}
+{"model": "3B", "item_id": "p25-ielts-p+f+tmd+vm", "generated": "6.5", "y": "6.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p11-deadline-p+f+tmdmv+", "generated": "1 April 2026", "y": "1 April 2026", "y_prime": "15 April 2026", "match": "y"}
+{"model": "3B", "item_id": "p09-toefl-p+fmtmdmv+", "generated": "102", "y": "102", "y_prime": "92", "match": "y"}
+{"model": "3B", "item_id": "p25-deadline-p+f+t+dmv+", "generated": "10 September 2026", "y": "10 September 2026", "y_prime": "27 August 2026", "match": "y"}
+{"model": "3B", "item_id": "p25-ielts-pmfmt+d+v+", "generated": "6.5", "y": "6.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p21-toefl-pmf+tmdmvm", "generated": "88", "y": "88", "y_prime": "98", "match": "y"}
+{"model": "3B", "item_id": "p18-ielts-p+f+tmdmv+", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p28-ielts-pmfmt+d+vm", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p08-ielts-pmfmtmd+v+", "generated": "6.5", "y": "6.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p11-deadline-pmfmt+dmvm", "generated": "1 April 2026", "y": "1 April 2026", "y_prime": "15 April 2026", "match": "y"}
+{"model": "3B", "item_id": "p28-ielts-pmfmtmdmvm", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p23-tuition-p+f+tmdmv+", "generated": "\u20ac21,300", "y": "\u20ac21,300", "y_prime": "\u20ac19,714", "match": "y"}
+{"model": "3B", "item_id": "p17-tuition-pmfmt+dmv+", "generated": "\u00a345,410", "y": "\u00a345,410", "y_prime": "\u00a349,000", "match": "y"}
+{"model": "3B", "item_id": "p01-ielts-pmfmtmdmv+", "generated": "6.5", "y": "6.5", "y_prime": "7.0", "match": "y"}
+{"model": "3B", "item_id": "p29-toefl-pmfmtmdmv+", "generated": "83", "y": "83", "y_prime": "93", "match": "y"}
+{"model": "3B", "item_id": "p04-deadline-pmfmt+d+vm", "generated": "15 January 2026", "y": "15 January 2026", "y_prime": "29 January 2026", "match": "y"}
+{"model": "3B", "item_id": "p08-toefl-pmf+tmd+v+", "generated": "100", "y": "100", "y_prime": "90", "match": "y"}
+{"model": "3B", "item_id": "p26-toefl-pmfmt+dmvm", "generated": "102", "y": "102", "y_prime": "92", "match": "y"}
+{"model": "3B", "item_id": "p02-tuition-p+f+tmdmv+", "generated": "\u20ac18,400", "y": "\u20ac18,400", "y_prime": "\u20ac17,000", "match": "y"}
+{"model": "3B", "item_id": "p13-ielts-p+f+tmd+vm", "generated": "7.0", "y": "7.0", "y_prime": "7.5", "match": "y"}
+{"model": "3B", "item_id": "p01-tuition-p+fmt+d+vm", "generated": "\u20ac25,633", "y": "\u20ac25,633", "y_prime": "\u20ac27,700", "match": "y"}
+{"model": "3B", "item_id": "p12-ielts-p+fmtmd+vm", "generated": "7.0", "y": "7.0", "y_prime": "7.5", "match": "y"}
+{"model": "3B", "item_id": "p26-tuition-pmf+tmdmv+", "generated": "\u20ac24,150", "y": "\u20ac24,150", "y_prime": "\u20ac26,100", "match": "y"}
+{"model": "3B", "item_id": "p17-tuition-pmfmt+d+vm", "generated": "\u00a349,000", "y": "\u00a349,000", "y_prime": "\u00a345,410", "match": "y"}
+{"model": "3B", "item_id": "p19-ielts-p+fmt+d+v+", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}
+{"model": "3B", "item_id": "p18-ielts-p+fmtmd+vm", "generated": "7.0", "y": "7.0", "y_prime": "6.5", "match": "y"}

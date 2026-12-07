@@ -1,0 +1,15 @@
+programme_id,field,value_official_or_first,source_1,value_other,source_2,note
+p01,toefl,100,TU Delft official admission requirements,90,Study in NL portal / StudyPath / bachelorsportal,national portal and aggregators show 90; official MSc page requires 100
+p17,ielts,6.5,Tutopiya (and Edinburgh online-programme pages),7.0,Mastersportal,two aggregators disagree for the same programme
+p12,tuition,26000 EUR,Study in NL portal / Mastersportal,17600 EUR,Tutopiya,aggregator shows a much lower fee
+p10,tuition,34470 GBP,Glasgow official page 2026-27,25750 GBP,Collegedunia,aggregator shows an outdated or different fee
+p04,tuition,342000 SEK (full programme),KTH official fees page,360000 SEK,TopUniversities / educations.com,aggregator value differs from official
+p13,tuition,9494 EUR,Mastersportal,7771 EUR,studyabroadupdates.com,two aggregators disagree
+p12,ielts,7.0,Study in NL portal,6.5,Collegedunia,aggregator lists a lower requirement
+p27,tuition,4380 CHF per year (2190 per semester),ETH Zurich official tuition fees page,1460 CHF per year,Mastersportal,aggregator shows the old single fee that no longer applies to most foreign students
+p24,tuition,370000 SEK,Lund official programme page (autumn 2026),340000 SEK,another Lund page (older round),two official pages of the same university disagree
+p23,ielts,7.0,Mastersportal,6.5,TopUniversities,aggregators disagree on the language requirement
+p25,toefl,90,Collegedunia,88,Mastersportal,aggregators disagree
+p29,tuition,17300 EUR,Mastersportal,16300 EUR,Study in Denmark / TopUniversities,portals disagree (likely different years)
+p19,tuition,15000 EUR,Helsinki official page,18000 EUR,Tutopiya,aggregator shows a higher fee
+p21,tuition,12000 EUR per year,Mastersportal,6000 EUR per year,Tutopiya,aggregator mixes up per-semester and per-year fee
